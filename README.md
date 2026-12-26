@@ -1,5 +1,12 @@
 # CDK4KT
 
+> [!NOTE]
+> **This library is no longer actively developed.** Published versions remain
+> available on Maven Central, so existing projects can keep using them, but no
+> updates for new AWS CDK releases are planned. For new projects, use the
+> [AWS CDK for Java](https://docs.aws.amazon.com/cdk/v2/guide/work-with-cdk-java.html)
+> directly from Kotlin.
+
 Provides a set of wrappers around the CDK that leverage the 
 DSL capabilities of Kotlin.
 
@@ -48,7 +55,3 @@ Function("SomeFunction") {
     // configure your function
 }
 ```
-
-The library will be enhanced with more Kotlin-like functionality, but
-given the sheer size of the CDK, it is unlikely that many constructs
-will be changed except those that are used by most stacks.
